@@ -1,0 +1,415 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial;
+    margin: 0;
+    background: rgb(58, 65, 63);
+}
+
+header {
+    background: rgb(96, 130, 113);
+    color: rgb(11, 11, 11);
+    padding: 70px 20px;
+    text-align: center;
+
+}
+
+header h2 {
+    font-size: 24px;
+    color: #070707;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+header h1 {
+    font-family: 'Inter' sans-serif;
+    font-size: 80px;
+    font-weight: bold;
+    color: #1a3a8a;
+    letter-spacing: 2px;
+    margin: auto;
+}
+
+.photo {
+
+    border-radius: 10px;
+    border: 4px solid #1a3a8a;
+    max-width: 10%;
+    height: auto;
+    display: block;
+    float: right;
+}
+
+header .logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+nav a {
+    color: rgb(18, 18, 18);
+    margin: 5px 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+h2 {
+    color: rgb(5, 5, 5);
+}
+
+.projet {
+    background: rgb(152, 72, 129);
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.barre {
+    width: 100%;
+    height: 20px;
+    background-color: rgb(238, 226, 226);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.niveau {
+    height: 100%;
+
+}
+
+
+.html {
+    width: 90%;
+}
+
+.css {
+    width: 85%;
+}
+
+
+.Langage-C {
+    width: 70%;
+    background-color: rgb(158, 93, 218);
+}
+
+.Algorithme {
+    width: 70%;
+    background-color: rgb(53, 96, 131);
+    ;
+
+}
+
+.Réseaux {
+    width: 85%;
+    background-color: rgb(5, 43, 49);
+}
+
+.Bureautique {
+    width: 80%;
+    background-color: aqua;
+}
+
+.badge {
+    display: inline;
+    padding: 8px 15px;
+    margin: 5px;
+    color: rgb(233, 233, 233);
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.card {
+    background: rgb(96, 130, 113);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.html {
+    background-color: rgb(133, 29, 29);
+}
+
+.css {
+    background-color: rgb(85, 97, 32);
+    ;
+}
+
+.flexbox {
+    background-color: rgb(42, 165, 101);
+}
+
+.contact {
+    width: 80%;
+    margin: 50px;
+    background: rgb(96, 130, 113);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column
+}
+
+label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+
+
+}
+
+input,
+select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    margin-top: 20px;
+    padding: none;
+    background-color: #1a3a8a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input:focus,
+select:focus {
+    border-color: #1a3a8a;
+    outline: none;
+}
+
+button:hover {
+    background-color: #3b82f6;
+}
+
+#parcours {
+    padding: 40px;
+    background-color: rgb(96, 130, 113);
+
+}
+
+.timeline {
+    position: relative;
+    margin-left: 20px;
+    border-left: 3px solid #3498db;
+}
+
+.etape {
+    position: relative;
+    margin: 20px 0;
+    padding-left: 20px;
+}
+
+.etape::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background-color: #3498db;
+    border-radius: 50%;
+
+}
+
+
+
+footer {
+    background: rgb(96, 130, 113);
+    color: rgb(11, 11, 11);
+    text-align: center;
+    padding: 5px;
+
+}
+
+footer a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #1a3a8a;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.logo {
+
+    height: 100px;
+    background-color: rgb(18, 18, 92);
+    color: rgb(9, 9, 9);
+    font-weight: bold;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: 0.3s;
+
+}
+
+.logo:hover {
+    transform: scale(1.2);
+}
+
+.container {
+    font-size: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+@media (max-width:1024px) {
+    body {
+        background: linear-gradient (135deg(58, 65, 63), rgd(96, 130, 113));
+    }
+
+    header {
+        padding: 65px 3rem;
+    }
+
+    header h1 {
+        font-size: 4.5rem;
+    }
+
+    header h2 {
+        font-size: 1.6rem;
+    }
+
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header h2 {
+        font-size: 1.4rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+
+    .contact {
+        width: 450px;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width:480px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    header .logo {
+        height: 45px;
+        width: 45px;
+        padding: 0;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+        letter-spacing: 0.5px;
+        margin-bottom: 10px;
+    }
+
+    header h2 {
+        font-size: 14px;
+        margin: 5px 0;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 20px 10px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    section h3 {
+        font-size: 15px;
+    }
+
+    section p {
+        font-size: 13px;
+    }
+
+    .photo {
+        margin: 10px 0;
+    }
+
+    .card {
+        padding: 10px;
+        margin: 10px 0;
+    }
+
+    .badge {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    .contact {
+        padding: 15px 10px;
+    }
+
+    button {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    :root {
+        color-scheme: light;
+    }
+}
